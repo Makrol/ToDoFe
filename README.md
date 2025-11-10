@@ -1,59 +1,60 @@
-# ToDoFe
+# 🧩 ToDoBe Frontend (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+Interfejs użytkownika aplikacji **ToDoBe** – systemu zarządzania zadaniami (To-Do).  
+Zbudowany w oparciu o **Angular 19**, **Angular Material** i **RxJS**.
 
-## Development server
+---
 
-To start a local development server, run:
+## ⚙️ Technologie
 
-```bash
-ng serve
+- **Angular**: 19.x  
+- **TypeScript**: 5.x  
+- **Angular Material**  
+- **RxJS** (reaktywne strumienie)  
+- **Bootstrap 5**  
+- **Jasmine + Karma** (testy jednostkowe)  
+
+---
+
+## 🧱 Wymagania
+
+| Narzędzie         | Wersja minimalna |
+|-------------------|-----------------|
+| [Node.js](https://nodejs.org/) | 20.x |
+| [npm](https://www.npmjs.com/)  | 9.x |
+| [Angular CLI](https://angular.dev/cli) | 19.x |
+
+> 💡 Jeśli nie masz Angular CLI, zainstaluj globalnie:
+> ```bash
+> npm install -g @angular/cli
+> ```
+
+---
+
+## 🚀 Uruchomienie projektu
+
+### 1️⃣ Klonowanie repozytorium
+
+```
+git clone https://github.com/<twoje-repo>/to-do-fe.git
+cd to-do-fe
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+### 2️⃣ Instalacja zależności
+```
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
+### 3️⃣ Uruchomienie aplikacji w trybie deweloperskim
+```
+npm start
 ```
 
-## Building
+Aplikacja będzie dostępna pod adresem: http://localhost:4200
 
-To build the project run:
+## 🧪 Testy
 
-```bash
-ng build
+Uruchom testy jednostkowe:
 ```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
+npm run test
 ```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
