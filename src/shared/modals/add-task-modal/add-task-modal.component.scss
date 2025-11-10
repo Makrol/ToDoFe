@@ -1,0 +1,13 @@
+mat-form-field {
+  width: 100%;
+}
+
+textarea[matInput],
+input[matInput] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+mat-checkbox {
+  width: 100%;
+}
